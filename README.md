@@ -2,7 +2,7 @@
 
 A curated list of free online Minecraft tools for Java and Bedrock Edition: command generators, seed maps, schematic converters, skin editors, resource pack makers, calculators and server file generators. Every tool on the list opens in the browser, with no download and no account.
 
-Most tools come from [MC Toolbox](https://mctoolbox.net/) and [MC Seed Map](https://mcseedmap.com/), which we build and keep up to date with each Minecraft release. Command generators and seed maps are tested against real vanilla servers of the versions they offer. The large community sites that every player uses are listed under [Other resources](#other-resources).
+Most tools come from [MC Toolbox](https://mctoolbox.net/) and [MC Seed Map](https://mcseedmap.com/), which we build and keep up to date with each Minecraft release. Command generators and seed maps are tested against real vanilla servers of the versions they offer. Well-known sites such as the Minecraft Wiki, Planet Minecraft and Modrinth are listed under [Popular Minecraft sites and software](#popular-minecraft-sites-and-software).
 
 Current versions covered: Java 26.3 and 26.4, Bedrock 26.6x.
 
@@ -20,7 +20,7 @@ Current versions covered: Java 26.3 and 26.4, Bedrock 26.6x.
 - [Modpacks](#modpacks)
 - [Servers](#servers)
 - [Worlds and NBT](#worlds-and-nbt)
-- [Other resources](#other-resources)
+- [Popular Minecraft sites and software](#popular-minecraft-sites-and-software)
 
 ## Seed maps and world generation
 
@@ -235,9 +235,9 @@ JSON files and lookups for map makers and data pack authors.
 - [level.dat Editor](https://mctoolbox.net/dat-editor) - Edit level.dat and player data files.
 - [NBT Editor](https://mctoolbox.net/minecraft-nbt-editor) - Open and edit NBT files such as .dat, .schem and .nbt.
 
-## Other resources
+## Popular Minecraft sites and software
 
-Large community sites and software for what the tools above do not cover.
+Mods, maps, packs, documentation and server software from the biggest names in the community.
 
 - [Minecraft Wiki](https://minecraft.wiki/) - The community wiki: blocks, mobs, commands, data values and version history.
 - [Planet Minecraft](https://www.planetminecraft.com/) - Community site for maps, skins, texture packs, data packs and builds.
