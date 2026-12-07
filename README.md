@@ -2,7 +2,7 @@
 
 A curated list of free online Minecraft tools for Java and Bedrock Edition: command generators, seed maps, schematic converters, skin editors, resource pack makers, calculators and server file generators. Every tool on the list opens in the browser, with no download and no account.
 
-Most tools come from [MC Toolbox](https://mctoolbox.net/) and [MC Seed Map](https://mcseedmap.com/), which we build and keep up to date with each Minecraft release. Command generators and seed maps are tested against real vanilla servers of the versions they offer. Where we do not make a tool, the best free one we know is listed under [Other tools](#other-tools).
+Most tools come from [MC Toolbox](https://mctoolbox.net/) and [MC Seed Map](https://mcseedmap.com/), which we build and keep up to date with each Minecraft release. Command generators and seed maps are tested against real vanilla servers of the versions they offer. The large community sites that every player uses are listed under [Other resources](#other-resources).
 
 Current versions covered: Java 26.3 and 26.4, Bedrock 26.6x.
 
@@ -20,7 +20,7 @@ Current versions covered: Java 26.3 and 26.4, Bedrock 26.6x.
 - [Modpacks](#modpacks)
 - [Servers](#servers)
 - [Worlds and NBT](#worlds-and-nbt)
-- [Other tools](#other-tools)
+- [Other resources](#other-resources)
 
 ## Seed maps and world generation
 
@@ -235,25 +235,17 @@ JSON files and lookups for map makers and data pack authors.
 - [level.dat Editor](https://mctoolbox.net/dat-editor) - Edit level.dat and player data files.
 - [NBT Editor](https://mctoolbox.net/minecraft-nbt-editor) - Open and edit NBT files such as .dat, .schem and .nbt.
 
-## Other tools
+## Other resources
 
-Free tools for jobs that MC Toolbox and MC Seed Map do not cover.
+Large community sites and software for what the tools above do not cover.
 
-- [Litematica](https://modrinth.com/mod/litematica) - Client mod that shows schematics in the world while you build.
+- [Minecraft Wiki](https://minecraft.wiki/) - The community wiki: blocks, mobs, commands, data values and version history.
+- [Planet Minecraft](https://www.planetminecraft.com/) - Community site for maps, skins, texture packs, data packs and builds.
+- [Modrinth](https://modrinth.com/) - Open platform for mods, modpacks, resource packs and shaders.
+- [CurseForge](https://www.curseforge.com/minecraft) - Mods, modpacks and add-ons for Java and Bedrock.
 - [WorldEdit](https://enginehub.org/worldedit) - In-game world editing, the source of most .schem files.
-- [Chunker](https://chunker.app/) - Converts whole worlds between Java and Bedrock.
-- [Amulet Editor](https://www.amuletmc.com/) - Desktop world editor for Java and Bedrock.
-- [MCA Selector](https://github.com/Querz/mcaselector) - Select, trim and delete chunks in region files.
-- [BlueMap](https://bluemap.bluecolored.de/) - 3D web map of a server world.
-- [Blockbench](https://www.blockbench.net/) - Model and texture editor for custom entities and items.
-- [Spyglass](https://github.com/SpyglassMC/Spyglass) - Language server for data pack files in VS Code.
-- [bridge.](https://bridge-core.app/) - Editor for Bedrock add-ons.
-- [Bedrock Wiki](https://wiki.bedrock.dev/) - Community documentation for add-on creators.
-- [Prism Launcher](https://prismlauncher.org/) - Launcher that imports CurseForge and Modrinth packs.
-- [packwiz](https://github.com/packwiz/packwiz) - Command line modpack manager.
 - [Paper](https://papermc.io/) - Fast server software with plugin support.
 - [Geyser](https://geysermc.org/) - Lets Bedrock players join Java servers.
-- [spark](https://spark.lucko.me/) - Performance profiler for servers and clients.
 
 ## Contributing
 
