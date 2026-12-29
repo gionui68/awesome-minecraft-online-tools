@@ -117,6 +117,7 @@ Shapes, block palettes and material lists.
 - [Block Gradient Generator](https://mctoolbox.net/block-gradient) - Block gradients of 3 to 24 steps between two blocks or colours.
 - [Material Calculator](https://mctoolbox.net/minecraft-material-calculator) - Turn a Litematica or schematic material list into raw resources and shulker boxes.
 - [Schematic Converter](https://mctoolbox.net/minecraft-schematic-converter) - Convert .litematic, .schem, .schematic, .nbt and .mcstructure, or export a build as a Bedrock .mcworld.
+- [Minecraft Schematics Library](https://mctoolbox.net/schematics?utm_source=github&utm_medium=referral&utm_campaign=schematics&utm_content=directory) - Browse survival bases, houses and castles, then check the dimensions, materials and 3D preview before downloading a build.
 - [Banner Maker](https://mctoolbox.net/banner) - Design banners and shields with loom steps and /give commands.
 - [Banner Letters](https://mctoolbox.net/banner-letters) - A to Z and 0 to 9 banners with loom steps.
 - [Crafting Planner](https://mctoolbox.net/crafting) - Plan crafting from finished item counts and get the raw materials for a build.
