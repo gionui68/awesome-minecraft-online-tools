@@ -4,7 +4,7 @@ A curated list of free online Minecraft tools for Java and Bedrock Edition: comm
 
 Most tools come from [MC Toolbox](https://mctoolbox.net/) and [MC Seed Map](https://mcseedmap.com/), which we build and keep up to date with each Minecraft release. Command generators and seed maps are tested against real vanilla servers of the versions they offer. Well-known sites such as the Minecraft Wiki, Planet Minecraft and Modrinth are listed under [Popular Minecraft sites and software](#popular-minecraft-sites-and-software).
 
-Current versions covered: Java 26.3 and 26.4, Bedrock 26.6x.
+Current versions covered: Java 26.4.1, 26.4, and 26.3; Bedrock 26.70 and 26.63.
 
 ## Contents
 
