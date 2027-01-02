@@ -105,6 +105,7 @@ Coloured text, books, signs and titles.
 
 Shapes, block palettes and material lists.
 
+- [MC Building Tools](https://mcbuildingtools.com/) - Free Minecraft shape generators and calculators for circles, polygons, spheres, domes and towers, with exact block counts and worked examples.
 - [Sphere Generator](https://mctoolbox.net/sphere) - Hollow or filled spheres and domes with a 3D preview, layer guide and schematic export.
 - [Circle Generator](https://mctoolbox.net/circle) - Circles and ovals up to 500 blocks wide, exported as PNG or schematic.
 - [3D Shape Generator](https://mctoolbox.net/3d-shape) - Cones, cylinders, prisms, hearts, gears and more, layer by layer.
