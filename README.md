@@ -132,6 +132,7 @@ From an image to a map or a build.
 - [Map Art Extractor](https://mctoolbox.net/map-art-extractor) - Decode map .dat files back into PNG images.
 - [Image to Pixel Art](https://mctoolbox.net/image-to-pixel-art) - Turn a photo into block pixel art with dithering and material counts.
 - [Pixel Art Editor](https://mctoolbox.net/pixel-art-editor) - Draw pixel art with block palettes, mirror tools and material counts.
+- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Build from an image layer by layer and download a CSV materials list.
 
 ## Redstone, farms and game mechanics
 
